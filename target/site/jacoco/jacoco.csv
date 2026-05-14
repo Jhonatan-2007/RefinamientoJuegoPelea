@@ -1,0 +1,10 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+juego-lucha,com.juego.patrones.factory,PersonajeFactory.TipoPersonaje,0,21,0,0,0,1,0,1,0,1
+juego-lucha,com.juego.patrones.factory,PersonajeFactory,11,51,2,6,2,8,3,6,1,2
+juego-lucha,com.juego.patrones.bridge,AtaqueNormal,6,17,0,0,1,3,1,3,1,3
+juego-lucha,com.juego.patrones.bridge,AtaqueMagico,6,17,0,0,1,3,1,3,1,3
+juego-lucha,com.juego.patrones.bridge,AtaqueFuerte,6,17,0,0,1,3,1,3,1,3
+juego-lucha,com.juego.model,Guerrero,8,12,0,0,2,2,1,2,1,2
+juego-lucha,com.juego.model,Mago,8,12,0,0,2,2,1,2,1,2
+juego-lucha,com.juego.model,PersonajeBridge,0,74,0,4,0,18,0,10,0,8
+juego-lucha,com.juego.juego,JuegoLucha,144,0,15,0,36,0,11,0,3,0

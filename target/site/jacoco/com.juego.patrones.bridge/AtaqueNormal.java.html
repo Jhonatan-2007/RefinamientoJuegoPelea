@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>AtaqueNormal.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">juego-lucha</a> &gt; <a href="index.source.html" class="el_package">com.juego.patrones.bridge</a> &gt; <span class="el_source">AtaqueNormal.java</span></div><h1>AtaqueNormal.java</h1><pre class="source lang-java linenums">package com.juego.patrones.bridge;
+
+import java.util.Random;
+
+/** PATRÓN BRIDGE – Concrete Implementor. Daño entre 10 y 30. */
+public class AtaqueNormal implements EstrategiaAtaque {
+    private static final int MIN = 10, MAX = 30;
+    private final Random random;
+
+<span class="fc" id="L10">    public AtaqueNormal()              { this.random = new Random(); }</span>
+<span class="nc" id="L11">    public AtaqueNormal(Random random) { this.random = random; }</span>
+
+<span class="fc" id="L13">    @Override public int    ejecutarAtaque()      { return random.nextInt(MAX - MIN + 1) + MIN; }</span>
+<span class="fc" id="L14">    @Override public String getNombreEstrategia() { return &quot;Ataque Normal&quot;; }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.9.202303310957</span></div></body></html>

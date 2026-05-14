@@ -1,0 +1,10 @@
+com/juego/patrones/bridge/AtaqueNormal.class
+com/juego/patrones/bridge/EstrategiaAtaque.class
+com/juego/patrones/bridge/AtaqueMagico.class
+com/juego/patrones/bridge/AtaqueFuerte.class
+com/juego/model/PersonajeBridge.class
+com/juego/model/Guerrero.class
+com/juego/patrones/factory/PersonajeFactory.class
+com/juego/patrones/factory/PersonajeFactory$TipoPersonaje.class
+com/juego/juego/JuegoLucha.class
+com/juego/model/Mago.class

@@ -1,0 +1,9 @@
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/juego/JuegoLucha.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/model/Guerrero.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/model/Mago.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/model/PersonajeBridge.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/bridge/AtaqueFuerte.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/bridge/AtaqueMagico.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/bridge/AtaqueNormal.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/bridge/EstrategiaAtaque.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/factory/PersonajeFactory.java
