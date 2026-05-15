@@ -7,3 +7,4 @@
 /workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/bridge/AtaqueNormal.java
 /workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/bridge/EstrategiaAtaque.java
 /workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/factory/PersonajeFactory.java
+/workspaces/RefinamientoJuegoPelea/src/main/java/com/juego/patrones/strategy/EstrategiaAtaque.java

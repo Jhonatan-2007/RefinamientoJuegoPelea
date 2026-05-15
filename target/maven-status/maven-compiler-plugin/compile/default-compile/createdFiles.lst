@@ -6,5 +6,6 @@ com/juego/model/PersonajeBridge.class
 com/juego/model/Guerrero.class
 com/juego/patrones/factory/PersonajeFactory.class
 com/juego/patrones/factory/PersonajeFactory$TipoPersonaje.class
+com/juego/patrones/strategy/EstrategiaAtaque.class
 com/juego/juego/JuegoLucha.class
 com/juego/model/Mago.class

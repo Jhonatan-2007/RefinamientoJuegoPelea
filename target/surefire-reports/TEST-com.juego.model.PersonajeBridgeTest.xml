@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.juego.model.PersonajeBridgeTest" time="1.945" tests="12" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.juego.model.PersonajeBridgeTest" time="2.528" tests="12" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -12,7 +12,7 @@
     <property name="java.vm.specification.version" value="25"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="/usr/local/sdkman/candidates/java/25.0.2-ms/lib"/>
-    <property name="sun.java.command" value="/workspaces/RefinamientoJuegoPelea/target/surefire/surefirebooter-20260514203144499_3.jar /workspaces/RefinamientoJuegoPelea/target/surefire 2026-05-14T20-31-42_924-jvmRun1 surefire-20260514203144499_1tmp surefire_0-20260514203144499_2tmp"/>
+    <property name="sun.java.command" value="/workspaces/RefinamientoJuegoPelea/target/surefire/surefirebooter-20260515161158572_3.jar /workspaces/RefinamientoJuegoPelea/target/surefire 2026-05-15T16-11-58_092-jvmRun1 surefire-20260515161158572_1tmp surefire_0-20260515161158572_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/workspaces/RefinamientoJuegoPelea/target/test-classes:/workspaces/RefinamientoJuegoPelea/target/classes:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.10.0/junit-jupiter-api-5.10.0.jar:/home/codespace/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/codespace/.m2/repository/org/junit/platform/junit-platform-commons/1.10.0/junit-platform-commons-1.10.0.jar:/home/codespace/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.10.0/junit-jupiter-engine-5.10.0.jar:/home/codespace/.m2/repository/org/junit/platform/junit-platform-engine/1.10.0/junit-platform-engine-1.10.0.jar:/home/codespace/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.10.0/junit-jupiter-params-5.10.0.jar:/home/codespace/.m2/repository/org/mockito/mockito-core/5.5.0/mockito-core-5.5.0.jar:/home/codespace/.m2/repository/net/bytebuddy/byte-buddy/1.14.6/byte-buddy-1.14.6.jar:/home/codespace/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.6/byte-buddy-agent-1.14.6.jar:/home/codespace/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/codespace/.m2/repository/org/mockito/mockito-junit-jupiter/5.5.0/mockito-junit-jupiter-5.5.0.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -27,7 +27,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
-    <property name="surefire.real.class.path" value="/workspaces/RefinamientoJuegoPelea/target/surefire/surefirebooter-20260514203144499_3.jar"/>
+    <property name="surefire.real.class.path" value="/workspaces/RefinamientoJuegoPelea/target/surefire/surefirebooter-20260515161158572_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.2+10-LTS"/>
     <property name="user.name" value="codespace"/>
@@ -55,7 +55,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="testCreacionMago" classname="com.juego.model.PersonajeBridgeTest" time="1.742">
+  <testcase name="testCreacionMago" classname="com.juego.model.PersonajeBridgeTest" time="2.29">
     <system-err><![CDATA[java.lang.instrument.IllegalClassFormatException: Error while instrumenting com/sun/tools/attach/VirtualMachine with JaCoCo 0.8.9.202303310957/c0ad781.
 	at org.jacoco.agent.rt.internal_4481564.CoverageTransformer.transform(CoverageTransformer.java:94)
 	at java.instrument/java.lang.instrument.ClassFileTransformer.transform(ClassFileTransformer.java:257)
@@ -166,9 +166,9 @@ WARNING: If a serviceability tool is not in use, please run with -Djdk.instrumen
 WARNING: Dynamic loading of agents will be disallowed by default in a future release
 ]]></system-err>
   </testcase>
-  <testcase name="testCreacionGuerrero" classname="com.juego.model.PersonajeBridgeTest" time="0.003"/>
-  <testcase name="testDanoNegativoIgnorado" classname="com.juego.model.PersonajeBridgeTest" time="0.001"/>
-  <testcase name="testDanoTrasCambioEstrategia" classname="com.juego.model.PersonajeBridgeTest" time="0.11">
+  <testcase name="testCreacionGuerrero" classname="com.juego.model.PersonajeBridgeTest" time="0.002"/>
+  <testcase name="testDanoNegativoIgnorado" classname="com.juego.model.PersonajeBridgeTest" time="0.006"/>
+  <testcase name="testDanoTrasCambioEstrategia" classname="com.juego.model.PersonajeBridgeTest" time="0.113">
     <system-out><![CDATA[  Thor usa 'Elite' → 45 daño
 ]]></system-out>
     <system-err><![CDATA[java.lang.instrument.IllegalClassFormatException: Error while instrumenting sun/util/resources/cldr/provider/CLDRLocaleDataMetaInfo with JaCoCo 0.8.9.202303310957/c0ad781.
@@ -207,7 +207,7 @@ WARNING: Dynamic loading of agents will be disallowed by default in a future rel
 	at java.base/java.io.PrintStream.format(PrintStream.java:1183)
 	at java.base/java.io.PrintStream.printf(PrintStream.java:1081)
 	at com.juego.model.PersonajeBridge.atacar(PersonajeBridge.java:19)
-	at com.juego.model.PersonajeBridgeTest.testDanoTrasCambioEstrategia(PersonajeBridgeTest.java:108)
+	at com.juego.model.PersonajeBridgeTest.testDanoTrasCambioEstrategia(PersonajeBridgeTest.java:110)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
@@ -292,18 +292,18 @@ Caused by: java.lang.IllegalArgumentException: Unsupported class file major vers
 	... 105 more
 ]]></system-err>
   </testcase>
-  <testcase name="testDanoExactoMata" classname="com.juego.model.PersonajeBridgeTest" time="0.003"/>
-  <testcase name="testAtaqueDelegaAlImplementor" classname="com.juego.model.PersonajeBridgeTest" time="0.006">
+  <testcase name="testDanoExactoMata" classname="com.juego.model.PersonajeBridgeTest" time="0.009"/>
+  <testcase name="testAtaqueDelegaAlImplementor" classname="com.juego.model.PersonajeBridgeTest" time="0.007">
     <system-out><![CDATA[  Atacante usa 'Mock' → 25 daño
 ]]></system-out>
   </testcase>
-  <testcase name="testDanoExactoAplicado" classname="com.juego.model.PersonajeBridgeTest" time="0.006">
+  <testcase name="testDanoExactoAplicado" classname="com.juego.model.PersonajeBridgeTest" time="0.004">
     <system-out><![CDATA[  X usa 'Mock' → 40 daño
 ]]></system-out>
   </testcase>
   <testcase name="testGuerreroEstrategiaDefault" classname="com.juego.model.PersonajeBridgeTest" time="0.001"/>
-  <testcase name="testMagoEstrategiaDefault" classname="com.juego.model.PersonajeBridgeTest" time="0.005"/>
-  <testcase name="testRecibirDano" classname="com.juego.model.PersonajeBridgeTest" time="0.001"/>
-  <testcase name="testHpNoNegativo" classname="com.juego.model.PersonajeBridgeTest" time="0.002"/>
-  <testcase name="testCambioEstrategiaRuntime" classname="com.juego.model.PersonajeBridgeTest" time="0.001"/>
+  <testcase name="testMagoEstrategiaDefault" classname="com.juego.model.PersonajeBridgeTest" time="0.007"/>
+  <testcase name="testRecibirDano" classname="com.juego.model.PersonajeBridgeTest" time="0.007"/>
+  <testcase name="testHpNoNegativo" classname="com.juego.model.PersonajeBridgeTest" time="0.003"/>
+  <testcase name="testCambioEstrategiaRuntime" classname="com.juego.model.PersonajeBridgeTest" time="0.003"/>
 </testsuite>

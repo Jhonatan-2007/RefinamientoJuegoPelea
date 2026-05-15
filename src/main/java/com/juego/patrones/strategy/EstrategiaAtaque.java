@@ -1,4 +1,4 @@
-package com.juego.patrones.bridge;
+package com.juego.patrones.strategy;
 
 public interface EstrategiaAtaque {
     int ejecutarAtaque();

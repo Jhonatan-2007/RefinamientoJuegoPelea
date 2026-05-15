@@ -1,6 +1,6 @@
 package com.juego.model;
 
-import com.juego.patrones.bridge.EstrategiaAtaque;
+import com.juego.patrones.strategy.EstrategiaAtaque;
 
 public abstract class PersonajeBridge {
     protected String nombre;

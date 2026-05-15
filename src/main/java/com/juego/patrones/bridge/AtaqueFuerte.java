@@ -1,8 +1,8 @@
 package com.juego.patrones.bridge;
 
+import com.juego.patrones.strategy.EstrategiaAtaque;
 import java.util.Random;
 
-/** PATRÓN BRIDGE – Concrete Implementor. Daño entre 25 y 50. */
 public class AtaqueFuerte implements EstrategiaAtaque {
     private static final int MIN = 25, MAX = 50;
     private final Random random;

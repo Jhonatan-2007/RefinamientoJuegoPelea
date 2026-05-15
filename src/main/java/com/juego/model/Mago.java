@@ -1,7 +1,7 @@
 package com.juego.model;
 
 import com.juego.patrones.bridge.AtaqueMagico;
-import com.juego.patrones.bridge.EstrategiaAtaque;
+import com.juego.patrones.strategy.EstrategiaAtaque;
 
 public class Mago extends PersonajeBridge {
     public Mago(String nombre)                     { super(nombre, new AtaqueMagico()); }

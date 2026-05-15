@@ -1,7 +1,7 @@
 package com.juego.model;
 
 import com.juego.patrones.bridge.AtaqueNormal;
-import com.juego.patrones.bridge.EstrategiaAtaque;
+import com.juego.patrones.strategy.EstrategiaAtaque;
 
 public class Guerrero extends PersonajeBridge {
     public Guerrero(String nombre)                     { super(nombre, new AtaqueNormal()); }
