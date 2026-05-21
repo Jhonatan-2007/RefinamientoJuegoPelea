@@ -1,1 +1,2 @@
 # RefinamientoJuegoPelea
+[![Java CI with Maven](https://github.com/Jhonatan-2007/RefinamientoJuegoPelea/actions/workflows/ci.yml/badge.svg)](https://github.com/Jhonatan-2007/RefinamientoJuegoPelea/actions/workflows/ci.yml)
